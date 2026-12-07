@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registro de Empleado en Firebase"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etNombreEmpleado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre del empleado"
+        android:inputType="textPersonName|textCapWords"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rol en el sistema de bodega"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spRolEmpleado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnEnviarFirebase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar a Firebase"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnListarFirebase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mostrar lista desde Firebase"
+        android:layout_marginBottom="12dp" />
+
+    <ListView
+        android:id="@+id/lvEmpleadosFirebase"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

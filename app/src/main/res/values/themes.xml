@@ -1,0 +1,22 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.SistemaDeBodega"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Botones con esquinas cuadradas -->
+        <item name="materialButtonStyle">@style/BotonCuadrado</item>
+
+    </style>
+
+    <style name="BotonCuadrado"
+        parent="Widget.Material3.Button">
+
+        <item name="cornerRadius">0dp</item>
+
+    </style>
+
+    <style name="Theme.SistemaDeBodega"
+        parent="Base.Theme.SistemaDeBodega" />
+
+</resources>

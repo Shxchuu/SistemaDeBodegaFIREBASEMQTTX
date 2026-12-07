@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mensajería MQTT"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/tvEstadoMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estado: Desconectado"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp" />
+
+    <EditText
+        android:id="@+id/etBrokerUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Bróker (ej. tcp://test.mosquitto.org:1883)"
+        android:text="tcp://test.mosquitto.org:1883"
+        android:inputType="textUri"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etTopicoMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tópico (ej. bodega/avisos)"
+        android:text="bodega/avisos"
+        android:inputType="text"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnConectarMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Conectar y suscribir"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/etMensajeMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Escribe un mensaje para enviar"
+        android:inputType="textCapSentences"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnEnviarMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar mensaje MQTT"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mensajes recibidos"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+
+    <ListView
+        android:id="@+id/lvMensajesMqtt"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
