@@ -1,5 +1,4 @@
 # Evaluación Final Unidad III - Programación Android
-**Proyecto:** Sistema de Bodega (`com.example.sistemadebodega`)  
 **Integración:** Firebase Realtime Database y Protocolo MQTT
 
 ---
